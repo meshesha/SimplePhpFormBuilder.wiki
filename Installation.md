@@ -39,3 +39,18 @@ Click "Continue".
 ***
 **step 6**: Installation completion - If everything is completed successfully you will see the next page:
 ![](https://user-images.githubusercontent.com/18533793/57522798-c9ec3800-732b-11e9-9759-7c496d85f545.png)
+Click the "Proceed to login page" link or insert the link on the homepage such as: http://localhost/SimplePhpFormBuilder/
+
+***
+**step 7**: Login page:
+![](https://user-images.githubusercontent.com/18533793/57522799-ca84ce80-732b-11e9-93cd-539e727d054d.png)
+Click "Login".
+![](https://user-images.githubusercontent.com/18533793/57522802-ca84ce80-732b-11e9-9db8-9c5fd84471f1.PNG)
+Enter user name : "Admin" <br>
+password: "Admin123".
+
+***
+**step 7**: Main application page:
+![](https://user-images.githubusercontent.com/18533793/57522800-ca84ce80-732b-11e9-83e7-cbb70fb90678.png)
+After entering the main page, we recommend changing the password of Admin user. <br>
+
