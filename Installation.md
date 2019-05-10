@@ -17,5 +17,8 @@ If all the requirements passed, click "Continue".If not, handle the problem acco
 ***
 **step 3**: Database Settings:
 ![](https://user-images.githubusercontent.com/18533793/57522794-c953a180-732b-11e9-83f1-c144f83953bf.png)
-
-
+_Database Host_: Hostname or IP-address of the database server.<br>
+_Database Name_:  The database used to hold the data : 'formbuilder' (Can not be changed).<br>
+_Database Username_: The username used to connect to the database server.<br>
+_Database Password_: The password is used together with the username to connect to the database server.<br>
+_Installation Type_: Choose "New".
