@@ -6,7 +6,16 @@
 **step 1**:  If everything goes well, the installation process starts and you see the next page:
 ![](https://user-images.githubusercontent.com/18533793/57522792-c953a180-732b-11e9-8970-97a34d88e4fe.png)
 Choose "Follow the **wizard** to install your program" and click "Start".<br>
+
+***
+
 **step 2**: the system checks the server requirements.
 ![](https://user-images.githubusercontent.com/18533793/57522793-c953a180-732b-11e9-8cac-d29bab88f8e7.png)
+If all the requirements passed, click "Continue".If not, handle the problem accordingly.
+
+
+***
+**step 3**: Database Settings:
+![](https://user-images.githubusercontent.com/18533793/57522794-c953a180-732b-11e9-83f1-c144f83953bf.png)
 
 
