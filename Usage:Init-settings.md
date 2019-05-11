@@ -15,7 +15,7 @@
 <tr>
 <td>Max file seize</td>
 <td>default max file size allowed (Bytes). 1KB = 1024 Bytes. 1MB = 1048576 Bytes</td>
-<td>1048576 Bytes</td>
+<td>1048576 Bytes (1MB)</td>
 </tr>
 <tr>
 <td>Enable User registration</td>
