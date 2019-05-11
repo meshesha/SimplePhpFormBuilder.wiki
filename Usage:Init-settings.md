@@ -4,7 +4,7 @@
 <tbody>
 <tr>
     <td>Name</td>
-    <td>Desciption</td>
+    <td>Description</td>
     <td>Default value</td>
 </tr>
 <tr>
