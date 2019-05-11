@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td>Enable User registration</td>
-<td>Enable User registration</td>
+<td>[Enable User registration/Create new account](https://user-images.githubusercontent.com/18533793/57574973-9ce27700-744a-11e9-828c-63847f3816ea.png)</td>
 <td>Yes</td>
 </tr>
 <tr>
@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td>Enable User Password Recovery</td>
-<td>Enable User Password Recovery ("Forgot password")</td>
+<td>Enable User Password Recovery (["Forgot password"](https://user-images.githubusercontent.com/18533793/57574969-9522d280-744a-11e9-8b09-f7d225a8d00e.png))</td>
 <td>Yes</td>
 </tr>
 <tr>
