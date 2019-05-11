@@ -1,4 +1,4 @@
-* Home
+* [Home](https://github.com/meshesha/SimplePhpFormBuilder/wiki)
 * Installation
 * usage
   - Initi settings
