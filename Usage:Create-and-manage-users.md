@@ -12,7 +12,7 @@
 ## Manage user
 ![](https://user-images.githubusercontent.com/18533793/57575322-e46c0180-7450-11e9-9d81-010d42c9b444.png)
 
-* To delete user , click "<b color='red'>Delete</b>" button. 
+* To delete user , click "<b font-color='red'>Delete</b>" button. 
 
 ### To change/update user data click on "Setting" button of the user:
 ![](https://user-images.githubusercontent.com/18533793/57575493-c227b300-7453-11e9-8586-5da217a26ad9.png)
