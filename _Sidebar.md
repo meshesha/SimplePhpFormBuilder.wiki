@@ -1,6 +1,6 @@
 * Home
 * Installation
-* usege
+* usage
   - Initi settings
   - Create users
   - Create groups
