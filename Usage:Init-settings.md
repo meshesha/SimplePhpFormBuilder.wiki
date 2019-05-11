@@ -87,14 +87,17 @@
 <tr>
 <td>SMTP Username</td>
 <td>Sets SMTP username</td>
+<td></td>
 </tr>
 <tr>
 <td>SMTP Password</td>
 <td>Sets SMTP password</td>
+<td></td>
 </tr>
 <tr>
 <td>SMTP Secure</td>
 <td>Sets connection prefix. Options are "", "ssl" or "tls"</td>
+<td></td>
 </tr>
 <tr>
 <td>From Email</td>
