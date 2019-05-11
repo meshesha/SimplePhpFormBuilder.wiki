@@ -19,7 +19,7 @@
 </tr>
 <tr>
 <td>Enable User registration</td>
-<td>[Enable User registration/Create new account](https://user-images.githubusercontent.com/18533793/57574973-9ce27700-744a-11e9-828c-63847f3816ea.png)</td>
+<td><a href="https://user-images.githubusercontent.com/18533793/57574973-9ce27700-744a-11e9-828c-63847f3816ea.png" target="_blank">Enable User registration/Create new account</a></td>
 <td>Yes</td>
 </tr>
 <tr>
