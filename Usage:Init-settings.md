@@ -34,7 +34,7 @@
 </tr>
 <tr>
 <td>Enable User Password Recovery</td>
-<td>Enable User Password Recovery (["Forgot password"](https://user-images.githubusercontent.com/18533793/57574969-9522d280-744a-11e9-8b09-f7d225a8d00e.png))</td>
+<td>Enable User Password Recovery (<a href="https://user-images.githubusercontent.com/18533793/57574969-9522d280-744a-11e9-8b09-f7d225a8d00e.png" target="_blank">"Forgot password"</a>)</td>
 <td>Yes</td>
 </tr>
 <tr>
