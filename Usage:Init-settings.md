@@ -24,7 +24,7 @@
 </tr>
 <tr>
 <td>Auto registration</td>
-<td>Accept automatically user registration after verification</td>
+<td>Accept automatically user registration after verification.<br>If enabled, once the user verifies by email, it will be added to a list of 'users' and deleted from a 'registration request' list. And if not enabled, The user request will remain on the list of 'registration request' until it is approved manually by the administrator.</td>
 <td>Yes</td>
 </tr>
 <tr>
