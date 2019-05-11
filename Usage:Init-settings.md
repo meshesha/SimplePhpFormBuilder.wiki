@@ -1,5 +1,5 @@
 ![](https://user-images.githubusercontent.com/18533793/57570943-33457700-7410-11e9-8015-a12a43214a70.png)
-# General settings
+# [General settings](https://user-images.githubusercontent.com/18533793/57570887-bd411000-740f-11e9-9dbc-eb7f0084fcf9.png)
 <table>
 <tbody>
 <tr>
@@ -61,7 +61,7 @@
 </table>
 
 ***
-# Email settings
+# [Email settings](https://user-images.githubusercontent.com/18533793/57570888-bdd9a680-740f-11e9-8ff2-621cc4f9adc8.png)
 <table>
 <tbody>
 <tr>
