@@ -2,7 +2,7 @@
 
 
 ***
-* Initi settings
+* Init settings
 * Create users
 * Create groups
 * Create Form
