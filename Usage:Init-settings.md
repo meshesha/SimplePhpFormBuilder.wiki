@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/18533793/57570943-33457700-7410-11e9-8015-a12a43214a70.png)
 # General settings
 <table>
 <tbody>
