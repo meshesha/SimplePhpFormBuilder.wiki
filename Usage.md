@@ -17,9 +17,9 @@
 4. Create Forms.
 
 ***
-* [Init settings](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Init-settings)
-* [Create users](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Create-users)
-* [Create groups](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-groups)
-* [Create Form](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-Form)
-* [Published Form page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Published-Form-page)
-* [Manage Form Page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Manage-Form-Page)
+  - [Init settings](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Init-settings)
+  - [Create and manage users](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Create-and-manage-users)
+  - [Create and manage groups](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-groups)
+  - [Create and manage Forms](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-Forms)
+  - [Published Form page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Published-Form-page)
+  - [Manage Form Page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Manage-Form-Page)
