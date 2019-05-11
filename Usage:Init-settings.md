@@ -29,7 +29,7 @@
 </tr>
 <tr>
 <td>New User Default Group</td>
-<td>Default Group of new user</td>
+<td>A group to which a user will be associated when registering a new user, if not associated with any group when creating the new user.Therefore, it is recommended to create a new group and associate new users with it.</td>
 <td>Managers</td>
 </tr>
 <tr>
