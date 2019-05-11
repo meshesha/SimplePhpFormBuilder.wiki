@@ -6,9 +6,9 @@
 * Menu button - Login user info and Logout button.
 
 ***
-* Init settings
-* Create users
-* Create groups
-* Create Form
-* Published Form page
-* Manage Form Page
+* [Init settings](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Init-settings)
+* [Create users](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Create-users)
+* [Create groups](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-groups)
+* [Create Form](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-Form)
+* [Published Form page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Published-Form-page)
+* [Manage Form Page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Manage-Form-Page)
