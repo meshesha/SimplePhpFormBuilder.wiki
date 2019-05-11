@@ -11,6 +11,10 @@
      2. "users & groups" tab -> "users" -> in admin row, click "Settings"-> change password -> click "Save".
 2. After that, change system settings according to what suits you.
    * go to ["Settings"](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Init-settings) tab
+3. Create groups and users.
+   * [users](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Create-users).
+   * [groups](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-groups).
+4. Create Forms.
 
 ***
 * [Init settings](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Init-settings)
