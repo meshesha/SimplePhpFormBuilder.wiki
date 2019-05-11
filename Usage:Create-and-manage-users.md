@@ -2,6 +2,11 @@
 
 ## Create user
 ![](https://user-images.githubusercontent.com/18533793/57571202-a2709a80-7413-11e9-872b-41de565bbd32.png)
-
+1. go to "users and groups" tab and click "users" on left side of the menu.
+2. click "Add user".
+   ![](https://user-images.githubusercontent.com/18533793/57575302-9ce57580-7450-11e9-80ab-f1e79aeb8e0a.png)
+3. fill "User name" (this is login user name), "Password", "Email" and choose "Groups".
+4. click "Save".
+* _note: the user not active yet._
 ***
 ## Manage user
