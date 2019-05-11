@@ -61,3 +61,59 @@
 
 ***
 # Email settings
+<table>
+<tbody>
+<tr>
+<td>Name</td>
+<td>Description</td>
+<td>Default value</td>
+</tr>
+<tr>
+<td>SMTP host</td>
+<td>Sets the SMTP hosts of your Email hosting</td>
+<td>localhost</td>
+</tr>
+<tr>
+<td>SMTP port</td>
+<td>ets the default SMTP server port</td>
+<td>25</td>
+</tr>
+<tr>
+<td>SMTP Auth</td>
+<td>Sets SMTP authentication. Utilizes the Username and Password variables</td>
+<td>false</td>
+</tr>
+<tr>
+<td>SMTP Username</td>
+<td>Sets SMTP username</td>
+</tr>
+<tr>
+<td>SMTP Password</td>
+<td>Sets SMTP password</td>
+</tr>
+<tr>
+<td>SMTP Secure</td>
+<td>Sets connection prefix. Options are "", "ssl" or "tls"</td>
+</tr>
+<tr>
+<td>From Email</td>
+<td>Sets the From email address for the message</td>
+<td>info@localhost.com</td>
+</tr>
+<tr>
+<td>From Name</td>
+<td>Sets the From name of the message</td>
+<td>localhost</td>
+</tr>
+<tr>
+<td>Verification Mail Subject</td>
+<td>Sets the Subject of the message</td>
+<td>Email Verification</td>
+</tr>
+<tr>
+<td>Reset password mail subject</td>
+<td>Sets the Subject of the Reset password mail message</td>
+<td>Reset password</td>
+</tr>
+</tbody>
+</table>
