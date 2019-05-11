@@ -17,4 +17,4 @@
 ### To change/update user data click on "Setting" button of the user:
 ![](https://user-images.githubusercontent.com/18533793/57575493-c227b300-7453-11e9-8586-5da217a26ad9.png)
 * in this window, you can change the data of the user.
-* To active user, in "Status" row , choose "Acrive", and click "Save" button.
+* To active user, in "Status" row , choose "Active", and click "Save" button.
