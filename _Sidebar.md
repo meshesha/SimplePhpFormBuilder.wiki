@@ -1,5 +1,5 @@
 * [Home](https://github.com/meshesha/SimplePhpFormBuilder/wiki)
-* Installation
+* [Installation](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Installation)
 * usage
   - Initi settings
   - Create users
