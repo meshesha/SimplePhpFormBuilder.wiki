@@ -1,3 +1,6 @@
+Home
+Installation
+usege
 * Initi settings
 * Create users
 * Create groups
