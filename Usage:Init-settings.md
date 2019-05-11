@@ -108,13 +108,13 @@
 </tr>
 <tr>
 <td>Verification Mail Subject</td>
-<td>Sets the Subject of the Verification Mail Subject message</td>
-<td>Email Verification</td>
+<td>The Subject of the Verification Mail Subject message</td>
+<td>"Email Verification"</td>
 </tr>
 <tr>
 <td>Reset password mail subject</td>
-<td>Sets the Subject of the Reset password mail message</td>
-<td>Reset password</td>
+<td>The Subject of the Reset password mail message</td>
+<td>"Reset password"</td>
 </tr>
 </tbody>
 </table>
