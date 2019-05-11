@@ -107,7 +107,7 @@
 </tr>
 <tr>
 <td>Verification Mail Subject</td>
-<td>Sets the Subject of the message</td>
+<td>Sets the Subject of the Verification Mail Subject message</td>
 <td>Email Verification</td>
 </tr>
 <tr>
