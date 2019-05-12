@@ -5,5 +5,50 @@
 
 ### 2. click "New form":
 ![](https://user-images.githubusercontent.com/18533793/57586336-39655180-74fd-11e9-99c6-fbfea50c7d1c.png)
+<table>
+<tbody>
+<tr>
+<td>Field name</td>
+<td>Description</td>
+<td>Is requared?</td>
+</tr>
+<tr>
+<td>Form name</td>
+<td>The name of the form.Will not appear on the form itself.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Form title</td>
+<td>
+<p>The title of the form.</p>
+<p>Define the title for your HTML form document (add to &lt;title&gt; tag).</p>
+</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Publish type</td>
+<td>
+<p>&nbsp;Accessibility to form:<strong><em> Public</em> </strong>or <strong><em>Users group</em></strong>.</p>
+<p>If you select "<strong><em>Users group</em></strong>", an additional field will be added ("Groups") that is required to select the group, which is allowed to access</p>
+</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Form managers</td>
+<td>Users who are authorized to manage the form</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Status</td>
+<td>The status of the form:<strong><em> Published</em> </strong>or <em><strong>Unpublished</strong>. </em>When you create the form record on the first time, you can not change the status, but only after saving.</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Note</td>
+<td>Comments or description on the form. Will not appear on the form itself.</td>
+<td>no</td>
+</tr>
+</tbody>
+</table>
 
 Soon...
