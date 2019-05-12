@@ -14,7 +14,7 @@
 3. Create groups and users.
    * [users](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Create-users).
    * [groups](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-groups).
-4. Create Forms.
+4. [Create Forms](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-Forms).
 
 ***
   - [Init settings](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Init-settings)
