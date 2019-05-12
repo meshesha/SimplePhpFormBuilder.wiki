@@ -10,7 +10,7 @@
 <tr>
 <td>Field name</td>
 <td>Description</td>
-<td>Is requared?</td>
+<td>Is required?</td>
 </tr>
 <tr>
 <td>Form name</td>
