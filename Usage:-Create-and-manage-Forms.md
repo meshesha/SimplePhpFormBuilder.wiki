@@ -50,7 +50,9 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 </tr>
 </tbody>
 </table>
+* After you've finished filling in the fields, click "Save".
 
-### Update Form
+### 3.Update Form
 ![](https://user-images.githubusercontent.com/18533793/57584570-acfb6480-74e5-11e9-868f-58d07e04d90a.png)
+* Click "Details".
 Soon...
