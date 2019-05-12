@@ -28,8 +28,8 @@
 <tr>
 <td>Publish type</td>
 <td>
-<p>&nbsp;Accessibility to form:<strong><em> Public</em> </strong>or <strong><em>Users group</em></strong>.</p>
-<p>If you select "<strong><em>Users group</em></strong>", an additional field will be added ("Groups") that is required to select the group, which is allowed to access</p>
+Accessibility to form:<strong><em> Public</em> </strong>or <strong><em>Users group</em></strong>.<br>
+If you select "<strong><em>Users group</em></strong>", an additional field will be added ("Groups") that is required to select the group, which is allowed to access.<br> If you select "Public" then anyone can see and fill in the form.
 </td>
 <td>yes</td>
 </tr>
