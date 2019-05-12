@@ -54,5 +54,7 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 
 ### 3.Update Form
 ![](https://user-images.githubusercontent.com/18533793/57584570-acfb6480-74e5-11e9-868f-58d07e04d90a.png)
-* Click "Details".
-Soon...
+* **Click "Details"**.
+![](https://user-images.githubusercontent.com/18533793/57584571-ad93fb00-74e5-11e9-845f-5ffd8020692b.png)
+
+Soon... (continue...)
