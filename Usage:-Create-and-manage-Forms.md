@@ -35,7 +35,7 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 </tr>
 <tr>
 <td>Form managers</td>
-<td>Users who are authorized to manage the form. If it is empty and you <em>set Administrator Users As Default Form Manager</em> in the "Settings" the the administrator users will be the manager of this form.</td>
+<td>Users who are authorized to manage the form. If it is empty and you <em>set Administrator Users As Default Form Manager</em> in the "Settings" then the administrator users will be the managers of this form.</td>
 <td>no</td>
 </tr>
 <tr>
