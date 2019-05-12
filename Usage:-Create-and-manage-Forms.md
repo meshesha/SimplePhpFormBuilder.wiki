@@ -21,7 +21,7 @@
 <td>Form title</td>
 <td>
 <p>The title of the form.</p>
-<p>Define the title for your HTML form document (add to &lt;title&gt; tag).</p>
+<p>Define the title for your HTML form document (added to &lt;title&gt; tag).</p>
 </td>
 <td>yes</td>
 </tr>
