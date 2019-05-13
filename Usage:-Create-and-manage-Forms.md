@@ -61,5 +61,9 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 ### 4.Create Form Template
 * To create the form template, in the "Form Template" row (In the previous picture), click the "Edit" button.
 ![](https://user-images.githubusercontent.com/18533793/57584572-ad93fb00-74e5-11e9-9f5f-c1328872fef4.png)
+* In this window you actually build the form itself.
+* This is [jQuery formBuilder](https://formbuilder.online/) plugin for drag and drop form creation.
+* For example:
+![](https://user-images.githubusercontent.com/18533793/57584573-ad93fb00-74e5-11e9-9dc3-7ba703f83cdd.png)
 
 Soon... (continue...)
