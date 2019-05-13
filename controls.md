@@ -13,3 +13,7 @@ These are the list of field types available in the "Form Builder":
 </td><td>
 <a href="https://user-images.githubusercontent.com/18533793/57642329-ba851d00-75bf-11e9-9c84-0daa24ccb10b.png"><img src="https://user-images.githubusercontent.com/18533793/57642329-ba851d00-75bf-11e9-9c84-0daa24ccb10b.png"  height="250" /></a>
 </td></tr></table>
+
+* Field Actions:
+
+![](https://user-images.githubusercontent.com/18533793/57644401-b4de0600-75c4-11e9-902d-2aaccc551ed3.png)
