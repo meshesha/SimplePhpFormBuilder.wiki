@@ -56,5 +56,10 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 ![](https://user-images.githubusercontent.com/18533793/57584570-acfb6480-74e5-11e9-868f-58d07e04d90a.png)
 * **Click "Details"**.
 ![](https://user-images.githubusercontent.com/18533793/57584571-ad93fb00-74e5-11e9-845f-5ffd8020692b.png)
+* In this window, you can change/update the data of the form.
+* For status, if you have not yet created the form itself (Template), the form can not be published. To do so, see next step.
+### 4.Create Form Template
+* To create the form template, in the "Form Template" row, click the "Edit" button.
+![](https://user-images.githubusercontent.com/18533793/57584572-ad93fb00-74e5-11e9-9f5f-c1328872fef4.png)
 
 Soon... (continue...)
