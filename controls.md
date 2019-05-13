@@ -15,5 +15,13 @@ These are the list of field types available in the "Form Builder":
 </td></tr></table>
 
 * Field Actions:
-
+When you drag and drop one of the field types into the edit field,
+You get 3 buttons on the side of the element.
 ![](https://user-images.githubusercontent.com/18533793/57644401-b4de0600-75c4-11e9-902d-2aaccc551ed3.png)
+
+![](https://user-images.githubusercontent.com/18533793/57645122-47cb7000-75c6-11e9-9729-d2598da72438.png)
+
+* Delete - remove the field element.
+* Copy - copy the field element and creatw another copy of the same type of field.
+* Edit - Opens properties of the field that can be modified.
+
