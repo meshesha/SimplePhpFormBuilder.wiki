@@ -88,4 +88,8 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 
 * After you've finished building the form template, click "Save" on the Action Buttons.
 
+### 5. Publication of the form
+* After you've built the form template (in the previous step), you can now publish the form by selecting "Published" in the status row.
+* And click "Save".
+
 Soon... (continue...)
