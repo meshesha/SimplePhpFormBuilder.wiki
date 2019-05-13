@@ -3,53 +3,33 @@
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls">controls</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-header">header</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-text">text</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-textarea">textarea</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-paragraph">paragraph</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-select">select</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-checkbox-group">checkbox-group</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-radio-group">radio-group</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-file">file</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-date">date</a><br>
 </td>
-</tr>
-<tr>
 <td>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 </td>
