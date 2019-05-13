@@ -94,4 +94,6 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 * Click the "Details" button again (as in step 3). Below the "Status" row will be a table and a link to the form page itself ("Web form") and a link to the form's management page ("Admin web form"):
 ![](https://user-images.githubusercontent.com/18533793/57584575-ae2c9180-74e5-11e9-97f0-97193c9d45ad.png)
 
+* _**Very important**_: To edit the form template, you must change the status to "unpublished" and save. Then the "Edit" button will be available. Can not edit while the form is in "Published" status.
+
 Soon... (continue...)
