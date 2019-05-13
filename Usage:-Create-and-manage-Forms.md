@@ -63,7 +63,7 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 ![](https://user-images.githubusercontent.com/18533793/57584572-ad93fb00-74e5-11e9-9f5f-c1328872fef4.png)
 * In this window you actually build the form itself.
 * This is [jQuery formBuilder](https://formbuilder.online/) plugin for drag and drop form creation.
-* [List of controls](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls):
+* [Controls](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls):
   - [header](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-header)
   - [text](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-text)
   - [textarea](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-textarea)
