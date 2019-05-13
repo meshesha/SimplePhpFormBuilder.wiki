@@ -22,6 +22,9 @@ You get 3 buttons on the side of the element.
 ![](https://user-images.githubusercontent.com/18533793/57645122-47cb7000-75c6-11e9-9729-d2598da72438.png)
 
 * Delete - remove the field element.
-* Copy - copy the field element and creatw another copy of the same type of field.
+* Copy - copy the field element and create another copy of the same type of field.
 * Edit - Opens properties of the field that can be modified.
 
+* properties of the field:
+![](https://user-images.githubusercontent.com/18533793/57645763-a9d8a500-75c7-11e9-8796-7ec1575296b6.png)
+This section allows you to change the properties of the field as desired.
