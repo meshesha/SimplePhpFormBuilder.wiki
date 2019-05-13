@@ -58,14 +58,11 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 ![](https://user-images.githubusercontent.com/18533793/57584571-ad93fb00-74e5-11e9-845f-5ffd8020692b.png)
 * In this window, you can change/update the data of the form.
 * For status, if you have not yet created the form itself (Template), the form can not be published. To do so, see next step.
-### 4.Create Form Template
+### 4.Create Form Template (Form builder window)
 * To create the form template, in the "Form Template" row (In the previous picture), click the "Edit" button.
 ![](https://user-images.githubusercontent.com/18533793/57584572-ad93fb00-74e5-11e9-9f5f-c1328872fef4.png)
 * In this window you actually build the form itself.
 * This is [jQuery formBuilder](https://formbuilder.online/) plugin for drag and drop form creation.
-* For example:
-![](https://user-images.githubusercontent.com/18533793/57584573-ad93fb00-74e5-11e9-9dc3-7ba703f83cdd.png)
-
 * List of controls:
   - header
   - text
@@ -77,5 +74,18 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
   - file
   - date
   - number
+* Action Buttons:
+![](https://user-images.githubusercontent.com/18533793/57635698-56a72800-75b0-11e9-9a5c-b95ada30be4a.png)
+  - Clear - Removes all fields you've added.
+  - Save - Saves the form template you've created.
+  - Preview - Displays (popup) a form preview.
+  - Close - close the Form builder window.
+* For example:
+![](https://user-images.githubusercontent.com/18533793/57584573-ad93fb00-74e5-11e9-9dc3-7ba703f83cdd.png)
+
+* The Preview:
+![](https://user-images.githubusercontent.com/18533793/57584574-ae2c9180-74e5-11e9-8d4d-8f999cd7556d.png)
+
+* After you've finished building the form template, click "Save" on the Action Buttons.
 
 Soon... (continue...)
