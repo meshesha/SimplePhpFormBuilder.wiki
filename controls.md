@@ -1,0 +1,10 @@
+  - header
+  - text
+  - textarea
+  - paragraph
+  - select
+  - checkbox-group
+  - radio-group
+  - file
+  - date
+  - number
