@@ -66,4 +66,16 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 * For example:
 ![](https://user-images.githubusercontent.com/18533793/57584573-ad93fb00-74e5-11e9-9dc3-7ba703f83cdd.png)
 
+* List of controls:
+  - header
+  - text
+  - textarea
+  - paragraph
+  - select
+  - checkbox-group
+  - radio-group
+  - file
+  - date
+  - number
+
 Soon... (continue...)
