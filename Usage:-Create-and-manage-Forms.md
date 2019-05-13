@@ -63,17 +63,17 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 ![](https://user-images.githubusercontent.com/18533793/57584572-ad93fb00-74e5-11e9-9f5f-c1328872fef4.png)
 * In this window you actually build the form itself.
 * This is [jQuery formBuilder](https://formbuilder.online/) plugin for drag and drop form creation.
-* List of controls:
-  - header
-  - text
-  - textarea
-  - paragraph
-  - select
-  - checkbox-group
-  - radio-group
-  - file
-  - date
-  - number
+* [List of controls](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls):
+  - [header](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-header)
+  - [text](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-text)
+  - [textarea](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-textarea)
+  - [paragraph](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-paragraph)
+  - [select](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-select)
+  - [checkbox-group](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-checkbox-group)
+  - [radio-group](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-radio-group)
+  - [file](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-file)
+  - [date](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-date)
+  - [number](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number)
 * Action Buttons:
 ![](https://user-images.githubusercontent.com/18533793/57635698-56a72800-75b0-11e9-9a5c-b95ada30be4a.png)
   - Clear - Removes all fields you've added.
