@@ -89,7 +89,9 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 * After you've finished building the form template, click "Save" on the Action Buttons.
 
 ### 5. Publication of the form
-* After you've built the form template (in the previous step), you can now publish the form by selecting "Published" in the status row.
+* After you've built the form template (in the previous step), you can now publish the form by selecting "Published" in the status row ("Update" window, step 3).
 * And click "Save".
+* Click the "Details" button again (as in step 3). Below the "Status" row will be a table and a link to the form page itself and a link to the form's management page:
+![](https://user-images.githubusercontent.com/18533793/57584575-ae2c9180-74e5-11e9-97f0-97193c9d45ad.png)
 
 Soon... (continue...)
