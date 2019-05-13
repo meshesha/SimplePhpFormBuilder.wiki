@@ -95,5 +95,3 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
 ![](https://user-images.githubusercontent.com/18533793/57584575-ae2c9180-74e5-11e9-97f0-97193c9d45ad.png)
 
 * _**Very important**_: To edit the form template, you must change the status to "unpublished" and save. Then the "Edit" button will be available. Can not edit while the form is in "Published" status.
-
-Soon... (continue...)
