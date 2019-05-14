@@ -77,6 +77,21 @@
 </td>
 <td>yes</td>
 </tr>
+<tr>
+<td>Toggle</td>
+<td></td>
+<td>no</td>
+</tr>
+<tr>
+<td>Inline</td>
+<td></td>
+<td>no</td>
+</tr>
+<tr>
+<td>Enable "Other"</td>
+<td></td>
+<td>no</td>
+</tr>
 </tbody>
 </table>
 
