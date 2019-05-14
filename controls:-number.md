@@ -74,14 +74,23 @@
 </tr>
 <tr>
 <td>Value</td>
-<td>Initial value to field</td>
+<td>Initial value to field (Specifies the default value)</td>
 <td>no</td>
 </tr>
 <tr>
-<td>Max Length</td>
-<td>Limit the number of characters allowed in a field. If blank then there is no limitation (but limited in the settings of the database).</td>
+<td>Min</td>
+<td>specifies the minimum value allowed</td>
+<td>no</td>
+</tr>
+<tr>
+<td>max</td>
+<td>specifies the maximum value allowed</td>
+<td>no</td>
+</tr>
+<tr>
+<td>step</td>
+<td>specifies the legal number intervals</td>
 <td>no</td>
 </tr>
 </tbody>
 </table>
-soon...
