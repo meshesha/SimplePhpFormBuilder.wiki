@@ -77,7 +77,15 @@
 <td>If selected then the list of the options will appear as a list and you can select more than one option by dragging the mouse or by pressing the "Ctrl" button on the keyboard and clicking the options you want to select.</td>
 <td>no</td>
 </tr>
+<tr>
+<td>Options</td>
+<td>Options list table.<br>
+In the left column you select the default option.<br>
+In the middle column you enter the name of the option.<br>
+In the right column, you enter the option value (Special characters and spaces are not allowed).
+If you want to delete an option, in the row of the option you want to delete, click the red "x".
+If you want to add an option, at the bottom of the table, click the "Add option" button.</td>
+<td>yes</td>
+</tr>
 </tbody>
 </table>
-
-soon...
