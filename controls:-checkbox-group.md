@@ -22,7 +22,7 @@
 
 ***
 * Checkbox -  select one or more options of a limited number of choices.
-![](https://user-images.githubusercontent.com/18533793/57646900-59167b80-75ca-11e9-9731-d8e1ea5baa3c.png)
+![](https://user-images.githubusercontent.com/18533793/57734453-93efe080-76aa-11e9-83fc-d09fd6bcb819.png)
 <table>
 <tbody>
 <tr>
