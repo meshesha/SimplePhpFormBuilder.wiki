@@ -48,11 +48,8 @@
 <td>Type</td>
 <td>The type attribute specifies the type of element to display.
 <br>Options:<br>
-<b>Text field</b> - Free text field - There is no limit to the character type. <br>
-<b>password</b> - Password field.<br>
-<b>email</b> - Email field - Restricts to email address format.<br>
-<b>color</b> - Colors selection field (currently not working in IE browser).<br>
-<b>tel</b> - Colors selection field (currently not working in IE browser).
+<b>Text Area</b> - Free text area field (with rows). <br>
+<b>tinymce</b> - rich text editing platform powered by <a href="https://www.tiny.cloud/">Tiny</a>.<br>
 </td>
 <td>yes</td>
 </tr>
