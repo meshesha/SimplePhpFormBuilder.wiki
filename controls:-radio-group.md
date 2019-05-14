@@ -22,7 +22,7 @@
 
 ***
 * Radio button -  select only one option from a limited number of choices. 
-![](https://user-images.githubusercontent.com/18533793/57646901-59167b80-75ca-11e9-884c-33ddf6c0a790.png)
+![](https://user-images.githubusercontent.com/18533793/57734454-93efe080-76aa-11e9-94a1-b2885f71be25.png)
 <table>
 <tbody>
 <tr>
