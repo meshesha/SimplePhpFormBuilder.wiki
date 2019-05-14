@@ -46,7 +46,14 @@
 </tr>
 <tr>
 <td>Type</td>
-<td>The type attribute specifies the type of element to display.</td>
+<td>The type attribute specifies the type of element to display.
+<br>Options:<br>
+Text field - Free text field - There is no limit to the character type. <br>
+password - Password field.<br>
+email - Email field - Restricts to email address format.<br>
+color - Colors selection field (currently not working in IE browser).<br>
+tel - Colors selection field (currently not working in IE browser).
+</td>
 <td>yes</td>
 </tr>
 <tr>
