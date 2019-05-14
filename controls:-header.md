@@ -59,5 +59,3 @@
 </tr>
 </tbody>
 </table>
-
-soon...
