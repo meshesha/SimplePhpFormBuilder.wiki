@@ -45,18 +45,6 @@
 </td>
 </tr>
 <tr>
-<td>Type</td>
-<td>The type attribute specifies the type of element to display.
-<br>Options:<br>
-<b>Text field</b> - Free text field - There is no limit to the character type. <br>
-<b>password</b> - Password field.<br>
-<b>email</b> - Email field - Restricts to email address format.<br>
-<b>color</b> - Colors selection field (currently not working in IE browser).<br>
-<b>tel</b> - Colors selection field (currently not working in IE browser).
-</td>
-<td>yes</td>
-</tr>
-<tr>
 <td>Required</td>
 <td>
 <p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.&lt;br&gt;Displays a red asterisk next to the field label.</p>
