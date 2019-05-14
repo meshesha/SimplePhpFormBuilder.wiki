@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* Single-line text field.
 ![](https://user-images.githubusercontent.com/18533793/57646224-c32e2100-75c8-11e9-9ab9-33fbaa9603d9.png)
 <table>
 <tbody>
