@@ -72,6 +72,11 @@
 </td>
 <td>yes</td>
 </tr>
+<tr>
+<td>Allow Multiple Selections</td>
+<td>If selected then the list of the options will appear as a list and you can select more than one option by dragging the mouse or by pressing the "Ctrl" button on the keyboard and clicking the options you want to select.</td>
+<td>no</td>
+</tr>
 </tbody>
 </table>
 
