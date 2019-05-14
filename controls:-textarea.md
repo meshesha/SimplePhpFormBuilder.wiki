@@ -91,6 +91,11 @@
 <td>Limit the number of characters allowed in a field. If blank then there is no limitation (but limited in the settings of the database).</td>
 <td>no</td>
 </tr>
+<tr>
+<td>Rows</td>
+<td>Specifies the visible height of a text area, in lines.</td>
+<td>no</td>
+</tr>
 </tbody>
 </table>
 
