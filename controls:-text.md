@@ -96,5 +96,3 @@
 </tr>
 </tbody>
 </table>
-
-soon...
