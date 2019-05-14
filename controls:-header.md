@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-*Used to add a title to a form.
+* Used to add a title to a form.
 ![](https://user-images.githubusercontent.com/18533793/57645763-a9d8a500-75c7-11e9-8796-7ec1575296b6.png)
 <table>
 <tbody>
