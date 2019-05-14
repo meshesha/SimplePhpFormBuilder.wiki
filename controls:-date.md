@@ -45,11 +45,6 @@
 </td>
 </tr>
 <tr>
-<td>Type</td>
-<td>The type attribute specifies the type of element to display.</td>
-<td>yes</td>
-</tr>
-<tr>
 <td>Required</td>
 <td>
 <p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.&lt;br&gt;Displays a red asterisk next to the field label.</p>
