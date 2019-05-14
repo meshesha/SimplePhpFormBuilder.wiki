@@ -32,8 +32,8 @@
 </tr>
 <tr>
 <td>Label</td>
-<td>label for the field element.</td>
-<td>recommended</td>
+<td>headings text</td>
+<td>yes</td>
 </tr>
 <tr>
 <td>Class</td>
@@ -46,16 +46,16 @@
 </tr>
 <tr>
 <td>Type</td>
-<td>&nbsp;The type attribute specifies the type of element to display.</td>
-<td>&nbsp;yes</td>
+<td>h1 to h4 used to define size of the headings text.<br><h1>Heading 1</h1><br>
+<h2>Heading 2</h2><br>
+<h3>Heading 3</h3><br>
+<h4>Heading 4</h4></td>
+<td>yes</td>
 </tr>
 <tr>
-<td>&nbsp;Required</td>
-<td>
-<p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.</p>
-<p><strong>Note:</strong> The required attribute works with the following input types: text, search, url, tel, email, password, date pickers, number, checkbox, radio, and file.</p>
-</td>
-<td>&nbsp;no</td>
+<td>Position</td>
+<td>define size of the headings text.Options: Center, right or left</td>
+<td>no.(Default: Left)</td>
 </tr>
 </tbody>
 </table>
