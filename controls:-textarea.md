@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* Multi-line text input control.
 ![](https://user-images.githubusercontent.com/18533793/57646339-07b9bc80-75c9-11e9-9777-05e6f181ab57.png)
 <table>
 <tbody>
