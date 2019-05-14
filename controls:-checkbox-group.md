@@ -79,17 +79,17 @@
 </tr>
 <tr>
 <td>Toggle</td>
-<td>use toggle Switch instead checkboxes: ![](https://user-images.githubusercontent.com/18533793/57734455-94887700-76aa-11e9-9e33-537dd0cb85e3.png)</td>
+<td>use toggle Switch instead checkboxes: <img src="https://user-images.githubusercontent.com/18533793/57734455-94887700-76aa-11e9-9e33-537dd0cb85e3.png" /></td>
 <td>no</td>
 </tr>
 <tr>
 <td>Inline</td>
-<td>Displays the options in a column instead of rows: ![](https://user-images.githubusercontent.com/18533793/57734456-94887700-76aa-11e9-9879-e4dbcf2c281a.png)</td>
+<td>Displays the options in a column instead of rows: <img src="https://user-images.githubusercontent.com/18533793/57734456-94887700-76aa-11e9-9879-e4dbcf2c281a.png" /></td>
 <td>no</td>
 </tr>
 <tr>
 <td>Enable "Other"</td>
-<td>If checked, it allows users to enter an unlisted option: ![](https://user-images.githubusercontent.com/18533793/57734458-94887700-76aa-11e9-81a3-0ec06e6c9ae1.png)</td>
+<td>If checked, it allows users to enter an unlisted option: <img src="https://user-images.githubusercontent.com/18533793/57734458-94887700-76aa-11e9-81a3-0ec06e6c9ae1.png" /></td>
 <td>no</td>
 </tr>
 <tr>
