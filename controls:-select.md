@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* Drop-down list.
 ![](https://user-images.githubusercontent.com/18533793/57646899-587de500-75ca-11e9-94cd-06f13844a158.png)
 <table>
 <tbody>
