@@ -23,4 +23,41 @@
 ***
 
 ![](https://user-images.githubusercontent.com/18533793/57646224-c32e2100-75c8-11e9-9ab9-33fbaa9603d9.png)
+<table>
+<tbody>
+<tr>
+<td>Field Name</td>
+<td>Description</td>
+<td>Is required?</td>
+</tr>
+<tr>
+<td>Label</td>
+<td>label for the field element.</td>
+<td>recommended</td>
+</tr>
+<tr>
+<td>Class</td>
+<td>
+<p>The class attribute is used to define styles for elements in css file.Required for developers. For future use.</p>
+</td>
+<td>
+<p>no</p>
+</td>
+</tr>
+<tr>
+<td>Type</td>
+<td>&nbsp;The type attribute specifies the type of element to display.</td>
+<td>&nbsp;yes</td>
+</tr>
+<tr>
+<td>&nbsp;Required</td>
+<td>
+<p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.</p>
+<p><strong>Note:</strong> The required attribute works with the following input types: text, search, url, tel, email, password, date pickers, number, checkbox, radio, and file.</p>
+</td>
+<td>&nbsp;no</td>
+</tr>
+</tbody>
+</table>
+
 soon...
