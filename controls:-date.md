@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* Date picker - The resulting value includes the year, month, and day.
 ![](https://user-images.githubusercontent.com/18533793/57646905-59af1200-75ca-11e9-99a6-39bc2d4f39a5.png)
 <table>
 <tbody>
