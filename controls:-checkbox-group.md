@@ -92,6 +92,19 @@
 <td></td>
 <td>no</td>
 </tr>
+<tr>
+<td>Options</td>
+<td>Options list table.<br>
+<ul>
+<li>In the left column you select the default options.</li>
+<li>In the middle column you enter the name of the option.</li>
+<li>In the right column, you enter the option value (Special characters and spaces are not allowed).</li>
+<li>If you want to delete an option, in the row of the option you want to delete, click the red "x".</li>
+<li>If you want to add an option, at the bottom of the table, click the "Add option" button.</li>
+</ul>
+</td>
+<td>yes</td>
+</tr>
 </tbody>
 </table>
 
