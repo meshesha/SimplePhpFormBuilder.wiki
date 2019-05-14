@@ -84,6 +84,16 @@
 </td>
 <td>yes</td>
 </tr>
+<tr>
+<td>Value</td>
+<td>Initial value to field</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Max Length</td>
+<td>Limit the number of characters allowed in a field. If blank then there is no limitation (but limited in the settings of the database).</td>
+<td>no</td>
+</tr>
 </tbody>
 </table>
 
