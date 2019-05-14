@@ -46,18 +46,37 @@
 </tr>
 <tr>
 <td>Type</td>
-<td>&nbsp;The type attribute specifies the type of element to display.</td>
-<td>&nbsp;yes</td>
+<td>The type attribute specifies the type of element to display.</td>
+<td>yes</td>
 </tr>
 <tr>
-<td>&nbsp;Required</td>
+<td>Required</td>
 <td>
-<p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.</p>
-<p><strong>Note:</strong> The required attribute works with the following input types: text, search, url, tel, email, password, date pickers, number, checkbox, radio, and file.</p>
+<p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.&lt;br&gt;Displays a red asterisk next to the field label.</p>
 </td>
-<td>&nbsp;no</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Help Text</td>
+<td>Displays a question mark next to the field label. When you move with your mouse cursor, the help text is displayed inside a tooltip</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Placeholder</td>
+<td>
+<p>The placeholder attribute specifies a short hint that describes the expected value of an input field (e.g. a sample value or a short description of the expected format).</p>
+<p>The short hint is displayed in the input field before the user enters a value.</p>
+</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Name</td>
+<td>
+<p>The name attribute specifies a uniq name for the element.</p>
+<p>This name attribute used as a reference when the data is submitted.</p>
+</td>
+<td>yes</td>
 </tr>
 </tbody>
 </table>
-
 soon...
