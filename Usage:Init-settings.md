@@ -9,7 +9,8 @@
 </tr>
 <tr>
 <td>Application Mode</td>
-<td>Application Mode: 0- Debag, 1- Production</td>
+<td>Application Mode: 0- Debag, 1- Production.<br>Debug mode will show the [Tracy](https://files.nette.org/git/doc-3.0/qs-tracybar.png) toolbar on all pages.</td>
+
 <td>Production</td>
 </tr>
 <tr>
