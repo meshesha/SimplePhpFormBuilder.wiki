@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* Used to add a pergraph to the form.
 ![](https://user-images.githubusercontent.com/18533793/57646591-98909800-75c9-11e9-9af4-4730bf68c404.png)
 <table>
 <tbody>
@@ -31,9 +31,9 @@
 <td>Is required?</td>
 </tr>
 <tr>
-<td>Label</td>
-<td>label for the field element.</td>
-<td>recommended</td>
+<td>Content</td>
+<td>pergraph content. </td>
+<td>yes</td>
 </tr>
 <tr>
 <td>Class</td>
@@ -46,16 +46,8 @@
 </tr>
 <tr>
 <td>Type</td>
-<td>&nbsp;The type attribute specifies the type of element to display.</td>
-<td>&nbsp;yes</td>
-</tr>
-<tr>
-<td>&nbsp;Required</td>
-<td>
-<p>The required attribute is a boolean attribute.When present, it specifies that an input field must be filled out before submitting the form.</p>
-<p><strong>Note:</strong> The required attribute works with the following input types: text, search, url, tel, email, password, date pickers, number, checkbox, radio, and file.</p>
-</td>
-<td>&nbsp;no</td>
+<td>The type attribute specifies the type of element to display.options:<br>P - Paragraph type.<br>other options - For future use. </td>
+<td>yes</td>
 </tr>
 </tbody>
 </table>
