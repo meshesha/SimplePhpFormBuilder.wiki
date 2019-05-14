@@ -46,7 +46,14 @@
 </tr>
 <tr>
 <td>Type</td>
-<td>The type attribute specifies the type of element to display.</td>
+<td>The type attribute specifies the type of element to display.
+<br>Options:<br>
+<b>Text field</b> - Free text field - There is no limit to the character type. <br>
+<b>password</b> - Password field.<br>
+<b>email</b> - Email field - Restricts to email address format.<br>
+<b>color</b> - Colors selection field (currently not working in IE browser).<br>
+<b>tel</b> - Colors selection field (currently not working in IE browser).
+</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -77,7 +84,16 @@
 </td>
 <td>yes</td>
 </tr>
+<tr>
+<td>Value</td>
+<td>Initial value to field</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Max Length</td>
+<td>Limit the number of characters allowed in a field. If blank then there is no limitation (but limited in the settings of the database).</td>
+<td>no</td>
+</tr>
 </tbody>
 </table>
-
 soon...
