@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* Checkbox -  select one or more options of a limited number of choices.
 ![](https://user-images.githubusercontent.com/18533793/57646900-59167b80-75ca-11e9-9731-d8e1ea5baa3c.png)
 <table>
 <tbody>
