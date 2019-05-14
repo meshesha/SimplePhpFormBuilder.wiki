@@ -72,6 +72,11 @@
 </td>
 <td>yes</td>
 </tr>
+<tr>
+<td>Value</td>
+<td>Initial value to field (Specifies the default date)</td>
+<td>no</td>
+</tr>
 </tbody>
 </table>
 soon...
