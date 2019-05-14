@@ -46,7 +46,7 @@
 </tr>
 <tr>
 <td>Type</td>
-<td>The type attribute specifies the type of element to display.</td>
+<td>The type attribute specifies the type of element to display.<br>Currently only one option is available ("File Upload").</td>
 <td>yes</td>
 </tr>
 <tr>
@@ -74,6 +74,25 @@
 <td>
 <p>The name attribute specifies a uniq name for the element.</p>
 <p>This name attribute used as a reference when the data is submitted.</p>
+</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Multiple Files</td>
+<td>If checked then this allow users to upload multiple files</td>
+<td>no</td>
+</tr>
+<tr>
+<td>File max size</td>
+<td>The maximum file size allowed to upload.</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>File size units</td>
+<td>Maximum file size units.<br>Along with the value set in "File max size", sets the full value of the maximum file size allowed to upload.<br>Option:<br>
+- Bytes<br>
+- Killobyte(kB)<br>
+- Megabyte(MB)
 </td>
 <td>yes</td>
 </tr>
