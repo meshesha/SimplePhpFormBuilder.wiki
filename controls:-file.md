@@ -21,7 +21,7 @@
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
 
 ***
-
+* File-select field and a "Browse" button for file uploads.
 ![](https://user-images.githubusercontent.com/18533793/57647263-24ef8a80-75cb-11e9-841d-9ee4b793f794.png)
 <table>
 <tbody>
