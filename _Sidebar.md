@@ -7,4 +7,6 @@
   - [Create and manage Forms](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-Forms)
   - [Published Form page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Published-Form-page)
   - [Form Manager Page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Form-Manager-Page)
+* Other topics
+ - [Difference between administrator user and form manager user]()
 * [LICENSE](https://github.com/meshesha/SimplePhpFormBuilder/blob/master/LICENSE)
