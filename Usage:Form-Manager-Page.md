@@ -10,4 +10,8 @@ To access the form's management page, There are two ways:
 3. Below the "Status" row in the table click the link of "Admin web form":
     <a href="https://user-images.githubusercontent.com/18533793/57779050-0bb31f00-772e-11e9-92dd-9f1f9cfaabfe.png"><img src="https://user-images.githubusercontent.com/18533793/57779050-0bb31f00-772e-11e9-92dd-9f1f9cfaabfe.png" height="300" /></a><br>
 
-## 2. Using a link
+### 2. <u>Access by using a link</u>
+The link format is `http(s)://root_url/SimplePhpFormBuilder/formadmin.php?id=X`,
+Where X is the ID of the form.
+* the ID of the form:
+![](https://user-images.githubusercontent.com/18533793/57776076-45345c00-7727-11e9-95bb-3284d3002c8c.png)
