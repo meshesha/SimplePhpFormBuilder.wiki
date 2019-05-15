@@ -9,4 +9,5 @@
   - [Form Manager Page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Form-Manager-Page)
 * [Other topics](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Other-topics)
   - [Difference between administrator user and form manager user](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Difference-between-administrator-user-and-form-manager-user)
+  - [Form behavior in different browsers](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Form-behavior-in-different-browsers)
 * [LICENSE](https://github.com/meshesha/SimplePhpFormBuilder/blob/master/LICENSE)
