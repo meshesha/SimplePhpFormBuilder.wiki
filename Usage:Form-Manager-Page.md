@@ -3,6 +3,8 @@
 To access the form's management page, There are two ways:
 1. From the Administration system page.
 2. Using a link.
+## Description:
+![](https://user-images.githubusercontent.com/18533793/57783736-538a7400-7737-11e9-9d4f-0188c595bdd3.png)
 
 ## 1. Access from the Administration system page:
 1. go to SimplePhpFormBuilder admin page (login if needed) and click the "form list" tab.
