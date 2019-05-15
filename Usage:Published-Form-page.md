@@ -17,7 +17,7 @@ You must first access the form's management page.<br> To do so. There are two wa
 1. From the Administration system page:
    It's the same as the previous,just instead of clicking on the ""Web form"'s link, click the "Admin web form"'s link.
 <br>
-<a href="https://user-images.githubusercontent.com/18533793/57779050-0bb31f00-772e-11e9-92dd-9f1f9cfaabfe.png"><img src="https://user-images.githubusercontent.com/18533793/57779050-0bb31f00-772e-11e9-92dd-9f1f9cfaabfe.png" height="200" /></a>
+<a href="https://user-images.githubusercontent.com/18533793/57779050-0bb31f00-772e-11e9-92dd-9f1f9cfaabfe.png"><img src="https://user-images.githubusercontent.com/18533793/57779050-0bb31f00-772e-11e9-92dd-9f1f9cfaabfe.png" height="200" /></a><br>
 2. Using a link
 
 ### 3. <u>Access from using a link</u>
