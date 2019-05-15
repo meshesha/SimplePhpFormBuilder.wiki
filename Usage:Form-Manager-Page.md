@@ -7,7 +7,7 @@ To access the form's management page, There are two ways:
 ![](https://user-images.githubusercontent.com/18533793/57783736-538a7400-7737-11e9-9d4f-0188c595bdd3.png)
 
 ## Submitted data Details
-    <a href="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png"><img src="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png" height="300" /></a><br>
+<a href="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png"><img src="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png" height="300" /></a><br>
 
 ***
 
