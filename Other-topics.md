@@ -1,0 +1,1 @@
+  - [Difference between administrator user and form manager user](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Difference-between-administrator-user-and-form-manager-user)
