@@ -1,3 +1,5 @@
+1. From the Administration system page.
+2. Using a link.
 
 To access the form's management page, There are two ways:
 1. From the Administration system page:
