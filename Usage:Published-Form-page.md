@@ -1,5 +1,5 @@
 # Form Web Page
-<a href="https://user-images.githubusercontent.com/18533793/57776074-45345c00-7727-11e9-805d-ddd20db6d5ad.png"><img src="https://user-images.githubusercontent.com/18533793/57776074-45345c00-7727-11e9-805d-ddd20db6d5ad.png"  height="250" /></a>
+<a href="https://user-images.githubusercontent.com/18533793/57776074-45345c00-7727-11e9-805d-ddd20db6d5ad.png"><img src="https://user-images.githubusercontent.com/18533793/57776074-45345c00-7727-11e9-805d-ddd20db6d5ad.png"  height="400" /></a>
 
 After you've [published the form](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-Forms#5-publication-of-the-form), there are three ways to access it:<br>
 1. From the Administration system.
