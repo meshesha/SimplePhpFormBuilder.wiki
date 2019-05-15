@@ -81,10 +81,10 @@ If you select "<strong><em>Users group</em></strong>", an additional field will 
   - Preview - Displays (popup) a form preview.
   - Close - close the Form builder window.
 * For example:
-![](https://user-images.githubusercontent.com/18533793/57584573-ad93fb00-74e5-11e9-9dc3-7ba703f83cdd.png)
+![](https://user-images.githubusercontent.com/18533793/57773832-9fcab980-7721-11e9-8b6e-ba17c14fe941.png)
 
 * The Preview:
-![](https://user-images.githubusercontent.com/18533793/57584574-ae2c9180-74e5-11e9-8d4d-8f999cd7556d.png)
+![](https://user-images.githubusercontent.com/18533793/57773834-9fcab980-7721-11e9-9d83-78b4c202404a.png)
 
 * After you've finished building the form template, click "Save" on the Action Buttons.
 
