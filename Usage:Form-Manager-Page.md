@@ -1,7 +1,7 @@
 <a href="https://user-images.githubusercontent.com/18533793/57779863-ad873b80-772f-11e9-9eed-cb49bb396352.png"><img src="https://user-images.githubusercontent.com/18533793/57779863-ad873b80-772f-11e9-9eed-cb49bb396352.png"  height="400" /></a>
 ### This page manages all data submitted from the form.
 To access the form's management page, There are two ways:
-1. From the Administration system page.
+1. [From the Administration system page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Form-Manager-Page#1-access-from-the-administration-system-page).
 2. Using a link.
 ## Description:
 ![](https://user-images.githubusercontent.com/18533793/57783736-538a7400-7737-11e9-9d4f-0188c595bdd3.png)
