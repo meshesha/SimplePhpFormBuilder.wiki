@@ -1,5 +1,5 @@
 <a href="https://user-images.githubusercontent.com/18533793/57779863-ad873b80-772f-11e9-9eed-cb49bb396352.png"><img src="https://user-images.githubusercontent.com/18533793/57779863-ad873b80-772f-11e9-9eed-cb49bb396352.png"  height="400" /></a>
-
+### This page manages all data submitted from the form.
 To access the form's management page, There are two ways:
 1. From the Administration system page.
 2. Using a link.
