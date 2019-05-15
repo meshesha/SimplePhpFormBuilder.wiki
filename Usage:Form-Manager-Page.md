@@ -31,7 +31,9 @@ To access the form's management page, There are two ways:
 <tr>
 <td>submitted data action buttons</td>
 <td>
-<p>"<strong>Details</strong>" button - enable you to displays all data in form configuration.<br />If the form has a file upload field, then a file table and a link to uploaded files will appear in this window.<br />The form can not be edited in this window.</p>
+<p>"<strong>Details</strong>" button - enable you to displays all data in form configuration.<br />If the form has a file upload field, then a file table and a link to uploaded files will appear in this window.<br />The form can not be edited in this window.
+<a href="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png"><img src="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png" height="300" /></a>
+</p>
 <p>"<strong>Delete</strong>" button - enable you to delete the row and it's data.</p>
 </td>
 </tr>
@@ -41,8 +43,6 @@ To access the form's management page, There are two ways:
 </tr>
 </tbody>
 </table>
-## Submitted data Details
-<a href="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png"><img src="https://user-images.githubusercontent.com/18533793/57783735-52f1dd80-7737-11e9-94f6-797483760b80.png" height="300" /></a><br>
 
 ***
 
