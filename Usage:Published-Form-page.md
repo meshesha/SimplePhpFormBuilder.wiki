@@ -12,7 +12,7 @@ After you've [published the form](https://github.com/meshesha/SimplePhpFormBuild
 3. Below the "Status" row in the table click the link of "Web form":
 ![](https://user-images.githubusercontent.com/18533793/57776072-449bc580-7727-11e9-8609-7fe00b432195.png)
 
-### 2. <u>Access from using a link</u>
+### 2. <u>Access by using a link</u>
 The link format is `http(s)://root url/SimplePhpFormBuilder/form.php?id=X`,
 Where X is the ID of the form.
 * the ID of the form:
