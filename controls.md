@@ -10,6 +10,7 @@ These are the list of field types available in the "Form Builder":
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-file">file</a><br>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-date">date</a><br>
 <a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-number">number</a>
+<a href="https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls:-table">table</a>
 </td><td>
 <a href="https://user-images.githubusercontent.com/18533793/57642329-ba851d00-75bf-11e9-9c84-0daa24ccb10b.png"><img src="https://user-images.githubusercontent.com/18533793/57642329-ba851d00-75bf-11e9-9c84-0daa24ccb10b.png"  height="250" /></a>
 </td></tr></table>
