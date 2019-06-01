@@ -5,6 +5,7 @@
   - [Create and manage users](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Create-and-manage-users)
   - [Create and manage groups](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-groups)
   - [Create and manage Forms](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:-Create-and-manage-Forms)
+     - [Controls](https://github.com/meshesha/SimplePhpFormBuilder/wiki/controls)
   - [Published Form page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Published-Form-page)
   - [Form Manager Page](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Usage:Form-Manager-Page)
 * [Other topics](https://github.com/meshesha/SimplePhpFormBuilder/wiki/Other-topics)
