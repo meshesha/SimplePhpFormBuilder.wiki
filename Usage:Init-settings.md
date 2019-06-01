@@ -125,4 +125,156 @@
 
 ***
 # [Default form style](https://user-images.githubusercontent.com/18533793/58741191-f709a300-841e-11e9-9a39-c25ae621f96a.png)
-  - TODO
+<table>
+    <tbody>
+        <tr>
+            <td>Name</td>
+            <td>Description</td>
+            <td>Default value</td>
+        </tr>
+        <tr>
+            <td>Form body bgcolor 1:</td>
+            <td>Sets form body bgcolor 1</td>
+            <td>
+                <div>
+                    <div>rgba(44, 43, 239, 0.55)</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form body bgcolor 2:</td>
+            <td>Sets form body bgcolor 2</td>
+            <td>
+                <div>
+                    <div>rgb(29, 59, 238)</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form body bgcolors angle:</td>
+            <td>Linear gradient color angle</td>
+            <td>
+                <div>
+                    <div>0</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Max Form body bgImage size:</td>
+            <td>Max Form body bgImage size allowed (Bytes). 1KB = 1024 Bytes. 1MB = 1048576 Bytes</td>
+            <td>
+                <div>
+                    <div>1048576</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form body bgImage attachment:</td>
+            <td>Form body bgImage attachment</td>
+            <td>
+                <div>
+                    <div>scroll</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form body bgImage position:</td>
+            <td>Form body bgImage position</td>
+            <td>
+                <div>
+                    <div>center center</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form body bgImage repet:</td>
+            <td>Form body bgImage repet</td>
+            <td>
+                <div>
+                    <div>repeat</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form body bgImage size:</td>
+            <td>Form body bgImage size</td>
+            <td>
+                <div>
+                    <div>auto</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form width:</td>
+            <td>Form width (%)</td>
+            <td>
+                <div>
+                    <div>80</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Vertical margin:</td>
+            <td>Form Vertical margin (%)</td>
+            <td>
+                <div>
+                    <div>5</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form bgcolor:</td>
+            <td>Form Background Color</td>
+            <td>
+                <div>
+                    <div>rgba(255, 255, 255, 1)</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form Opacity:</td>
+            <td>Form Opacity (%)</td>
+            <td>
+                <div>
+                    <div>100</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form border size:</td>
+            <td>Form border size (px)</td>
+            <td>
+                <div>
+                    <div>1</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form border type:</td>
+            <td>Form border type</td>
+            <td>
+                <div>
+                    <div>solid</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form border color:</td>
+            <td>Form border color</td>
+            <td>
+                <div>
+                    <div>rgba(0, 0, 0, 1)</div>
+                </div>
+            </td>
+        </tr>
+        <tr>
+            <td>Form border radius:</td>
+            <td>Form border radius size (px)</td>
+            <td>
+                <div>
+                    <div>5</div>
+                </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
